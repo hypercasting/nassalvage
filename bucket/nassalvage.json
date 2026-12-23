@@ -1,10 +1,10 @@
 {
-    "version": "1.0.45",
+    "version": "1.0.46",
     "description": "Bring back photos, videos and documents from a Synology NAS hit by ransomware. Free scan; the NAS is only read; nothing is uploaded.",
     "homepage": "https://nassalvage.com",
     "license": "Proprietary",
-    "url": "https://nassalvage.com/dl/NASSalvage-Setup-1.0.45.exe",
-    "hash": "2c307ce1f4f516de3bb95c535fe0ed11cf8268103e5fd28e96b69c8852cf4f7c",
+    "url": "https://nassalvage.com/dl/NASSalvage-Setup-1.0.46.exe",
+    "hash": "8ec79ed7539d8b52e7b4810c905daffe33d506624d15478072c25a07f079f9e4",
     "innosetup": true,
     "shortcuts": [
         [
